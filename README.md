@@ -14,7 +14,7 @@ A configurable verilog timer and up/down counter with a programmable prescaler, 
 8. Active-low asynchronous reset.
 9. Prescaler can be disabled by setting its value to zero.
 
-# Archietecture 
+# Architecture 
 
 The design consists of two main functional blocks:
 
@@ -27,7 +27,7 @@ The design consists of two main functional blocks:
 
 2. Up/Down Counter
 
-   1. upports both incrementing and decrementing operations.
+   1. Supports both incrementing and decrementing operations.
    2. Uses the generated timer tick to control counting.
    3. Supports manual loading, starting, stopping, and pausing.
    4. Generates a timeout pulse when the configured terminal condition is reached.
